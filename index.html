@@ -318,7 +318,7 @@ var S = {
       S.UI.simulate(decodeURI(action).substring(i + 3));
     } else {
       // ====================
-      S.UI.simulate('#countdown 3|2026，再见|2027，你好|亲爱的|愿我们|岁岁常欢愉|年年皆胜意|所求皆如愿|所行皆坦途|所遇皆温柔|所爱皆长久|新的一年|仍是你');
+      S.UI.simulate('#countdown 3|2026，再见|2027，你好|亲爱的|愿我们|岁岁常欢愉|年年皆胜意|所求皆如愿|所行皆坦途|所遇皆温柔|所爱皆长久|新的一年|仍是你|最后，|祝君|诸事顺遂');
     }
     S.Drawing.loop(function () {
       S.Shape.render();
@@ -595,7 +595,7 @@ S.Dot.prototype = {
   }
 }
 S.ShapeBuilder = (function () {
-  var gap = 13,
+  var gap = 11,
     shapeCanvas = document.createElement('canvas'),
     shapeContext = shapeCanvas.getContext('2d'),
     fontSize = 500,
@@ -719,7 +719,7 @@ S.Shape = (function () {
           x: n.dots[i].x + cx,
           y: n.dots[i].y + cy,
           a: 1,
-          z: 5,
+          z: 4,
           h: 0
         }));
         n.dots = n.dots.slice(0, i).concat(n.dots.slice(i + 1));
